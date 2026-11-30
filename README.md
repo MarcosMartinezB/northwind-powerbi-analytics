@@ -38,7 +38,7 @@ Solución de **Inteligencia de Negocios (BI)** desarrollada en **Microsoft Power
 
 ### Estructura del Repositorio
 ```text
-Eva3_Manejo_de_Datos/
+northwind-powerbi-analytics/
 ├── Eva3 Marcos Martinez.pbix   # Archivo fuente de Power BI Desktop (modelo, medidas DAX y visuales)
 ├── Northwind.accdb             # Base de datos relacional de origen
 └── README.md                   # Documentación del proyecto
@@ -48,7 +48,7 @@ Eva3_Manejo_de_Datos/
 1. Instala [Microsoft Power BI Desktop](https://powerbi.microsoft.com/desktop/).
 2. Clona este repositorio:
    ```bash
-   git clone https://github.com/MarcosMartinezB/Eva3_Manejo_de_Datos.git
+   git clone https://github.com/MarcosMartinezB/northwind-powerbi-analytics.git
    ```
 3. Abre `Eva3 Marcos Martinez.pbix` en Power BI Desktop.
 4. *(Opcional)* Si deseas refrescar la fuente local, actualiza la ruta hacia `Northwind.accdb` en **Transformar datos → Configuración de origen de datos**.
@@ -85,7 +85,7 @@ Eva3_Manejo_de_Datos/
 
 ### Repository Structure
 ```text
-Eva3_Manejo_de_Datos/
+northwind-powerbi-analytics/
 ├── Eva3 Marcos Martinez.pbix   # Power BI Desktop source file (data model, DAX measures & visuals)
 ├── Northwind.accdb             # Source relational database
 └── README.md                   # Project documentation
@@ -95,7 +95,7 @@ Eva3_Manejo_de_Datos/
 1. Install [Microsoft Power BI Desktop](https://powerbi.microsoft.com/desktop/).
 2. Clone this repository:
    ```bash
-   git clone https://github.com/MarcosMartinezB/Eva3_Manejo_de_Datos.git
+   git clone https://github.com/MarcosMartinezB/northwind-powerbi-analytics.git
    ```
 3. Open `Eva3 Marcos Martinez.pbix` in Power BI Desktop.
 4. *(Optional)* To refresh data locally, point the data source path to `Northwind.accdb` under **Transform data → Data source settings**.
